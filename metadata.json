@@ -1,0 +1,6 @@
+{
+  "name": "My Sepuluh Salju — Sewaan Dekorasi & Props Majlis",
+  "description": "Landing page interaktif dan mesra jualan untuk sewaan Dessert Table, Candy Wall, Welcome Mirror, Farmers Market, Picnic Deco & Soopa Doopa di Taiping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

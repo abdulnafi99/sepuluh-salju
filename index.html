@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Sepuluh Salju — Sewaan Dekorasi &amp; Props Majlis</title>
+    <meta
+      name="description"
+      content="Landing page interaktif dan mesra jualan untuk sewaan Dessert Table, Candy Wall, Welcome Mirror, Farmers Market, Picnic Deco &amp; Soopa Doopa di Taiping."
+    />
+    <meta property="og:title" content="My Sepuluh Salju — Sewaan Dekorasi &amp; Props Majlis" />
+    <meta
+      property="og:description"
+      content="Landing page interaktif dan mesra jualan untuk sewaan Dessert Table, Candy Wall, Welcome Mirror, Farmers Market, Picnic Deco &amp; Soopa Doopa di Taiping."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <!-- Confetti canvas for playful conversion feedback -->
+    <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+    <!-- Scroll Progress Hairline -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div id="scrollProgressBar" class="scroll-progress__bar"></div>
+    </div>
+
+    <!-- Top Navigation Bar (Strict 3-Zone Contract) -->
+    <header class="site-header" id="topHeader">
+      <div class="container header-inner">
+        <a href="#utama" class="brand-wordmark" aria-label="My Sepuluh Salju — Laman Utama">
+          <span class="brand-logo-wrap" aria-hidden="true">
+            <img
+              class="brand-logo-img"
+              src="/assets/aistudio/IMG-20261222-WA0000_e4784989.jpg"
+              alt="Logo Sepuluh Salju"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            />
+          </span>
+          <span>My Sepuluh Salju</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="#pakej" class="nav-link">Pakej</a>
+          <a href="#kalkulator" class="nav-link">Kalkulator</a>
+          <a href="#cara-tempah" class="nav-link">Cara Tempah</a>
+          <a href="#soalan" class="nav-link">Soalan</a>
+        </nav>
+
+        <button
+          type="button"
+          class="btn btn-primary header-cta"
+          id="openCartBtn"
+          aria-label="Semak troli sebut harga"
+        >
+          <span>Semak Troli</span>
+          <span class="cart-count" id="headerCartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="utama">
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-blob hero-blob--sun" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob--mint" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob--coral" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker">Taiping &amp; Sekitarnya · Sewaan Props &amp; Dekorasi Majlis</p>
+            <h1 class="hero-title">
+              Majlis Lebih <span class="highlight-swoosh">Ceria</span>, Tetamu Terpukau Sejak Langkah Pertama.
+            </h1>
+            <p class="hero-lead">
+              Pilih daripada 15 koleksi siap hias — Dessert Table, Candy Wall, Welcome Mirror,
+              Farmers Market, Picnic Deco di Taman Tasik Taiping hingga Soopa Doopa. Semak harga
+              telus dan hantar tempahan terus ke WhatsApp dalam satu klik.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#pakej" class="btn btn-primary btn-lg">
+                <span>Pilih Pakej Sekarang</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a href="#kalkulator" class="btn-link">
+                <span>Kira Anggaran Majlis</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Playful Flyer Spotlight Deck -->
+          <div class="hero-showcase" id="heroShowcase" aria-label="Sorotan pakej pilihan">
+            <div class="hero-deck" id="heroDeck">
+              <div class="deck-card deck-card--back-left" aria-hidden="true">
+                <img id="deckBackLeftImg" src="/assets/aistudio/IMG-20261222-WA0014_b471779d.jpg" alt="" referrerpolicy="no-referrer" />
+              </div>
+              <div class="deck-card deck-card--back-right" aria-hidden="true">
+                <img id="deckBackRightImg" src="/assets/aistudio/IMG-20261222-WA0013_efb8527c.jpg" alt="" referrerpolicy="no-referrer" />
+              </div>
+              <article class="deck-card deck-card--active" id="deckActiveCard">
+                <button type="button" class="deck-media-btn" id="deckInspectBtn" aria-label="Lihat poster penuh pakej pilihan">
+                  <img
+                    id="deckMainImg"
+                    src="/assets/aistudio/IMG-20261222-WA0007_28f8df65.jpg"
+                    alt="Sewaan Farmers Market oleh My Sepuluh Salju"
+                    fetchpriority="high"
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                  />
+                </button>
+                <div class="deck-caption">
+                  <div class="deck-caption__text">
+                    <p class="deck-kicker" id="deckKicker">Paling Popular · 100–1000 pax</p>
+                    <h2 class="deck-title" id="deckTitle">Farmers Market Lengkap Sayuran</h2>
+                  </div>
+                  <div class="deck-caption__action">
+                    <strong class="deck-price tabular" id="deckPrice">RM650+</strong>
+                    <button type="button" class="btn-mini" id="deckJumpBtn">Lihat</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="deck-controls">
+              <button type="button" class="deck-arrow" id="deckPrevBtn" aria-label="Pakej sebelumnya">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg>
+              </button>
+              <div class="deck-dots" id="deckDots" role="tablist" aria-label="Pilih sorotan pakej"></div>
+              <button type="button" class="deck-arrow" id="deckNextBtn" aria-label="Pakej seterusnya">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-Width Clean Trust Strip Below Hero Split -->
+        <div class="container">
+          <div class="trust-strip" role="list" aria-label="Kelebihan utama">
+            <div class="trust-item" role="listitem">
+              <strong class="trust-value tabular">15</strong>
+              <span class="trust-label">Koleksi Poster &amp; Pakej</span>
+            </div>
+            <div class="trust-item" role="listitem">
+              <strong class="trust-value tabular">RM55</strong>
+              <span class="trust-label">Harga Sewaan Bermula</span>
+            </div>
+            <div class="trust-item" role="listitem">
+              <strong class="trust-value tabular">7</strong>
+              <span class="trust-label">Tema Warna Dekorasi</span>
+            </div>
+            <div class="trust-item" role="listitem">
+              <strong class="trust-value tabular">017-3171462</strong>
+              <span class="trust-label">Tempahan Pantas WhatsApp</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Sales Catalog -->
+      <section class="section section--catalog" id="pakej">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker">Katalog Lengkap 2026</p>
+            <h2 class="section-title">Pilih Pakej Kegemaran Anda</h2>
+            <p class="section-subtitle">
+              Susunan grid bento yang kemas untuk anda bandingkan pakej dengan pantas — ketik mana-mana
+              poster untuk butiran penuh dan gambar besar, atau terus tekan + Troli.
+            </p>
+          </div>
+
+          <!-- Filter & Search Toolbar -->
+          <div class="catalog-toolbar reveal">
+            <div class="filter-bar" id="filterBar" role="tablist" aria-label="Tapis kategori pakej">
+              <div class="filter-indicator" id="filterIndicator" aria-hidden="true"></div>
+              <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">Semua (15)</button>
+              <button type="button" class="filter-tab" data-filter="dessert" role="tab" aria-selected="false">Dessert Table</button>
+              <button type="button" class="filter-tab" data-filter="props" role="tab" aria-selected="false">Candy &amp; Props</button>
+              <button type="button" class="filter-tab" data-filter="meja" role="tab" aria-selected="false">Meja &amp; Kerusi</button>
+              <button type="button" class="filter-tab" data-filter="market" role="tab" aria-selected="false">Farmers Market</button>
+              <button type="button" class="filter-tab" data-filter="picnic" role="tab" aria-selected="false">Picnic Deco</button>
+              <button type="button" class="filter-tab" data-filter="soopa" role="tab" aria-selected="false">Soopa Doopa</button>
+            </div>
+
+            <div class="toolbar-controls">
+              <label class="search-field" aria-label="Cari pakej">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <input
+                  type="search"
+                  id="catalogSearch"
+                  placeholder="Cari pakej (cth: Rahmah, Mirror)..."
+                  autocomplete="off"
+                />
+              </label>
+
+              <select id="catalogSort" class="sort-select" aria-label="Susun harga pakej">
+                <option value="featured">Susunan Pilihan</option>
+                <option value="price-asc">Harga Terendah</option>
+                <option value="price-desc">Harga Tertinggi</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="catalog-meta" id="catalogMeta">Menunjukkan 15 daripada 15 pakej tersedia</p>
+
+          <!-- Product Grid -->
+          <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+
+          <!-- Empty State -->
+          <div class="empty-state" id="catalogEmpty" hidden>
+            <h3>Tiada pakej sepadan dengan carian anda.</h3>
+            <p>Cuba kata kunci lain atau paparkan semula semua 15 koleksi kami.</p>
+            <button type="button" class="btn btn-primary" id="resetFilterBtn">Papar Semua Pakej</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Package Calculator / Event Builder -->
+      <section class="section section--builder" id="kalkulator">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker">Kalkulator Interaktif</p>
+            <h2 class="section-title">Rancang Set Majlis Dalam 30 Saat</h2>
+            <p class="section-subtitle">
+              Tak pasti nak gabungkan pakej mana? Pilih tema, jumlah tetamu dan add-on di bawah untuk
+              dapatkan anggaran harga serta-merta.
+            </p>
+          </div>
+
+          <div class="builder-layout reveal">
+            <div class="builder-panel">
+              <div class="builder-group">
+                <h3 class="builder-label">01. Jenis Majlis Anda</h3>
+                <div class="choice-grid" id="eventTypeChoices">
+                  <button type="button" class="choice-card is-selected" data-event="birthday">
+                    <strong>Hari Jadi / Aqiqah</strong>
+                    <span>Fokus ceria &amp; kanak-kanak</span>
+                  </button>
+                  <button type="button" class="choice-card" data-event="wedding">
+                    <strong>Tunang / Kahwin</strong>
+                    <span>Elegan putih &amp; bunga segar</span>
+                  </button>
+                  <button type="button" class="choice-card" data-event="picnic">
+                    <strong>Picnic Tasik</strong>
+                    <span>Slot pagi santai 2 jam</span>
+                  </button>
+                  <button type="button" class="choice-card" data-event="corporate">
+                    <strong>Rewang / Keluarga</strong>
+                    <span>Skala besar 100+ tetamu</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="builder-group">
+                <div class="slider-header">
+                  <h3 class="builder-label">02. Anggaran Bilangan Tetamu</h3>
+                  <output id="guestCountOut" class="guest-output tabular" for="guestRange">80 tetamu</output>
+                </div>
+                <input
+                  type="range"
+                  id="guestRange"
+                  class="playful-range"
+                  min="10"
+                  max="800"
+                  step="10"
+                  value="80"
+                />
+                <div class="range-ticks">
+                  <span>10 pax</span>
+                  <span>100 pax</span>
+                  <span>300 pax</span>
+                  <span>800 pax</span>
+                </div>
+              </div>
+
+              <div class="builder-group">
+                <div class="slider-header">
+                  <h3 class="builder-label">03. Pilih 1 Daripada 7 Tema Warna</h3>
+                  <span class="theme-selected-name" id="selectedThemeName">Emerald</span>
+                </div>
+                <div class="swatch-grid" id="themeSwatches" role="radiogroup" aria-label="Pilih tema warna"></div>
+              </div>
+
+              <div class="builder-group">
+                <h3 class="builder-label">04. Tambahan Add-On (Pilihan)</h3>
+                <div class="addon-list" id="addonList">
+                  <label class="addon-row">
+                    <input type="checkbox" data-addon-id="addon-table-6" data-name="Meja Hidangan 6ft + Alas" data-price="40" />
+                    <span class="addon-info">
+                      <strong>Meja Hidangan 6ft + Alas</strong>
+                      <span>Sesuai untuk susunan lauk atau kek utama</span>
+                    </span>
+                    <span class="addon-price tabular">+RM40</span>
+                  </label>
+                  <label class="addon-row">
+                    <input type="checkbox" data-addon-id="addon-table-4" data-name="Meja Hidangan 4ft + Alas" data-price="30" />
+                    <span class="addon-info">
+                      <strong>Meja Hidangan 4ft + Alas</strong>
+                      <span>Meja tambahan kemas untuk sudut air atau goodies</span>
+                    </span>
+                    <span class="addon-price tabular">+RM30</span>
+                  </label>
+                  <label class="addon-row">
+                    <input type="checkbox" data-addon-id="addon-tissue" data-name="Kotak Tisu + Isi (4 meja)" data-price="20" />
+                    <span class="addon-info">
+                      <strong>Kotak Tisu + Isi (4 Set)</strong>
+                      <span>Kadar RM5 setiap meja — kemas &amp; sedia guna</span>
+                    </span>
+                    <span class="addon-price tabular">+RM20</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Calculation Summary -->
+            <aside class="builder-summary" id="builderSummary">
+              <div class="summary-accent-bar" id="summaryAccentBar" aria-hidden="true"></div>
+              <p class="summary-kicker">Cadangan Pintar Untuk Anda</p>
+              <h3 class="summary-title" id="summaryTitle">Set Ceria Hari Jadi</h3>
+              <p class="summary-meta" id="summaryMeta">80 tetamu · Tema Emerald</p>
+
+              <ul class="summary-items" id="summaryItems"></ul>
+
+              <div class="summary-divider"></div>
+
+              <div class="summary-total-row">
+                <span>Anggaran Jumlah</span>
+                <strong class="summary-total tabular" id="summaryTotal">RM265</strong>
+              </div>
+              <p class="summary-note">
+                Harga tidak termasuk kos pengangkutan &amp; isian (jika berkenaan). Pengesahan slot dibuat
+                melalui WhatsApp.
+              </p>
+
+              <button type="button" class="btn btn-primary btn-block" id="addBuilderToCartBtn">
+                <span>Masukkan Set Cadangan ke Troli</span>
+              </button>
+              <a
+                id="builderWhatsAppLink"
+                class="btn btn-whatsapp btn-block"
+                href="https://wa.me/60173171462"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Hantar Terus ke WhatsApp</span>
+              </a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- How to Order + Important Notes -->
+      <section class="section section--steps" id="cara-tempah">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker">Mudah &amp; Telus</p>
+            <h2 class="section-title">3 Langkah Kunci Tarikh Majlis</h2>
+          </div>
+
+          <div class="steps-grid reveal">
+            <article class="step-card">
+              <span class="step-number tabular">01</span>
+              <h3>Pilih Pakej &amp; Tema</h3>
+              <p>
+                Terokai 15 pilihan pakej, tentukan varian seperti saiz Candy Wall, tempoh Soopa Doopa
+                atau rekaan sticker Welcome Mirror.
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-number tabular">02</span>
+              <h3>Hantar Ringkasan WhatsApp</h3>
+              <p>
+                Tekan butang troli untuk jana mesej tempahan lengkap dengan tarikh &amp; lokasi majlis
+                terus ke talian 017-3171462.
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-number tabular">03</span>
+              <h3>Kami Setup, Anda Raikan</h3>
+              <p>
+                Selepas slot disahkan, pasukan My Sepuluh Salju uruskan susunan kemas agar anda boleh
+                meraikan detik indah bersama tetamu.
+              </p>
+            </article>
+          </div>
+
+          <div class="notes-strip reveal">
+            <div class="note-item">
+              <strong>Pengangkutan &amp; Isian</strong>
+              <span>Semua harga pakej tidak termasuk kos pengangkutan. Candy Wall &amp; Props Goodies tidak termasuk isian makanan.</span>
+            </div>
+            <div class="note-item">
+              <strong>Picnic Deco Taman Tasik</strong>
+              <span>Terhad untuk slot pagi sahaja dengan had masa 2 jam di Taiping Lake Garden.</span>
+            </div>
+            <div class="note-item">
+              <strong>Had Keselamatan Soopa Doopa</strong>
+              <span>Kategori bukan heavy duty. Had 4–5 orang kanak-kanak pada satu masa (berat maks 40kg).</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Accordion -->
+      <section class="section section--faq" id="soalan">
+        <div class="container faq-container">
+          <div class="section-head reveal">
+            <p class="section-kicker">Soalan Lazim</p>
+            <h2 class="section-title">Jawapan Pantas Sebelum Tempah</h2>
+          </div>
+
+          <div class="faq-list reveal" id="faqList">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                <span>Adakah harga termasuk kos penghantaran dan pemasangan?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Harga yang dipaparkan adalah kadar sewaan pakej sahaja dan tidak termasuk kos
+                  pengangkutan. Sila sertakan lokasi majlis semasa menghantar mesej WhatsApp untuk
+                  kiraan caj penghantaran yang tepat.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Bolehkah saya tukar warna reben dan rekaan sticker Welcome Mirror?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Ya! Untuk Meja &amp; Kerusi terdapat 7 tema warna (Caramel, Soft Pink, Maroon, Off
+                  White, Emerald, Soft Blue &amp; Soft Purple). Bagi Welcome Mirror pula, anda boleh
+                  pilih antara 4 rekaan sticker custom: Simple &amp; Classic, Floral Theme, Monogram
+                  Style atau Doa &amp; Thanks.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Apa yang termasuk dalam Pakej Farmers Market (RM650–RM1,000)?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Pakej lengkap ini merangkumi 8 hingga 10 jenis sayuran segar (mengikut pakej
+                  100–1,000 pax), tetamu boleh memilih 3 jenis sayur, plastik percuma serta bantuan
+                  kru bertugas secara percuma.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Berapa awal saya patut kunci tarikh majlis?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Disyorkan menempah sekurang-kurangnya 2 hingga 4 minggu lebih awal terutamanya bagi
+                  cuti sekolah, hujung minggu dan slot pagi Picnic Deco di Taiping Lake Garden kerana
+                  kuota harian adalah terhad.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Direct Booking Conversion Form -->
+      <section class="section section--contact" id="tempah">
+        <div class="container contact-grid reveal">
+          <div class="contact-copy">
+            <p class="section-kicker">Tempahan Pantas</p>
+            <h2 class="section-title">Sedia Meriahkan Majlis Anda?</h2>
+            <p class="section-lead">
+              Isi butiran ringkas untuk semak kekosongan tarikh dan terima sebut harga rasmi melalui
+              WhatsApp daripada pasukan My Sepuluh Salju.
+            </p>
+            <div class="direct-contact-line">
+              <span>WhatsApp Terus</span>
+              <a href="https://wa.me/60173171462" target="_blank" rel="noopener noreferrer" class="tabular">
+                017-3171462
+              </a>
+            </div>
+            <div class="direct-contact-line">
+              <span>Kawasan Utama</span>
+              <span>Taiping, Kamunting &amp; Sekitarnya</span>
+            </div>
+          </div>
+
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="custName">Nama Penuh</label>
+                <input type="text" id="custName" name="custName" placeholder="Cth: Nurul Aina" required />
+                <span class="field-error" id="errName"></span>
+              </div>
+              <div class="field">
+                <label for="custPhone">No. WhatsApp</label>
+                <input type="tel" id="custPhone" name="custPhone" placeholder="Cth: 012-3456789" required />
+                <span class="field-error" id="errPhone"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="eventDate">Tarikh Majlis</label>
+                <input type="date" id="eventDate" name="eventDate" required />
+                <span class="field-error" id="errDate"></span>
+              </div>
+              <div class="field">
+                <label for="eventLocation">Lokasi / Kawasan</label>
+                <input type="text" id="eventLocation" name="eventLocation" placeholder="Cth: Taman Tasik Taiping" required />
+                <span class="field-error" id="errLocation"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="eventNotes">Pakej Diminati &amp; Nota Tema</label>
+              <textarea
+                id="eventNotes"
+                name="eventNotes"
+                rows="3"
+                placeholder="Cth: Pakej Dessert Rahmah C + Soopa Doopa 24 jam, tema Soft Pink."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              <span>Jana Mesej &amp; Semak Slot</span>
+            </button>
+
+            <div class="form-success" id="formSuccess" hidden>
+              <h4>Mesej Tempahan Siap Dihantar!</h4>
+              <p>Tekan butang di bawah untuk terus buka WhatsApp dengan semua butiran anda.</p>
+              <div class="success-actions">
+                <a
+                  id="formWhatsAppHref"
+                  href="https://wa.me/60173171462"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp"
+                >
+                  Buka WhatsApp Sekarang
+                </a>
+                <button type="button" class="btn btn-outline" id="copyFormMsgBtn">Salin Mesej</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#utama" class="brand-wordmark footer-brand" aria-label="My Sepuluh Salju — Kembali ke atas">
+          <span class="brand-logo-wrap brand-logo-wrap--footer" aria-hidden="true">
+            <img
+              class="brand-logo-img"
+              src="/assets/aistudio/IMG-20261222-WA0000_e4784989.jpg"
+              alt="Logo Sepuluh Salju"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            />
+          </span>
+          <span>My Sepuluh Salju</span>
+        </a>
+        <nav class="footer-nav" aria-label="Pautan footer">
+          <a href="#pakej">Pakej</a>
+          <a href="#kalkulator">Kalkulator</a>
+          <a href="#cara-tempah">Cara Tempah</a>
+          <a href="#soalan">Soalan Lazim</a>
+          <a href="https://wa.me/60173171462" target="_blank" rel="noopener noreferrer">WhatsApp 017-3171462</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 My Sepuluh Salju · Taiping, Perak.</p>
+      </div>
+    </footer>
+
+    <!-- Compact Mobile Sticky Cart Bar (Well under 15% mobile height) -->
+    <div class="mobile-cart-bar" id="mobileCartBar" hidden>
+      <div class="mobile-cart-bar__info">
+        <span id="mobileCartCountText">0 item</span>
+        <strong class="tabular" id="mobileCartTotalText">RM0</strong>
+      </div>
+      <button type="button" class="btn btn-primary" id="mobileOpenCartBtn">Semak Troli</button>
+    </div>
+
+    <!-- Slide-Over Quote Cart Drawer -->
+    <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle" hidden>
+      <div class="drawer-header">
+        <div>
+          <h2 id="cartDrawerTitle">Troli Sebut Harga</h2>
+          <p class="drawer-sub">Hantar senarai terus ke WhatsApp 017-3171462</p>
+        </div>
+        <button type="button" class="icon-close" id="closeCartBtn" aria-label="Tutup troli">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="cartDrawerBody"></div>
+
+      <div class="drawer-footer">
+        <div class="drawer-meta-inputs">
+          <input type="date" id="cartEventDate" aria-label="Tarikh majlis" />
+          <input type="text" id="cartEventArea" placeholder="Lokasi (cth: Taiping)" aria-label="Lokasi majlis" />
+        </div>
+        <div class="drawer-total-row">
+          <span>Anggaran Jumlah</span>
+          <strong class="tabular" id="cartTotalValue">RM0</strong>
+        </div>
+        <p class="drawer-disclaimer">Tidak termasuk caj pengangkutan &amp; isian (jika berkenaan).</p>
+        <a
+          id="cartWhatsAppBtn"
+          class="btn btn-whatsapp btn-block btn-lg"
+          href="https://wa.me/60173171462"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Hantar Pesanan ke WhatsApp
+        </a>
+        <div class="drawer-secondary-actions">
+          <button type="button" class="btn-text-subtle" id="copyCartBtn">Salin Ringkasan</button>
+          <button type="button" class="btn-text-subtle btn-text-danger" id="clearCartBtn">Kosongkan Troli</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Full-Res Flyer Lightbox Modal -->
+    <div class="lightbox" id="flyerLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div class="lightbox-dialog">
+        <button type="button" class="icon-close lightbox-close" id="closeLightboxBtn" aria-label="Tutup paparan poster">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+
+        <div class="lightbox-media">
+          <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightboxPrevBtn" aria-label="Poster sebelumnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6"></path>
+            </svg>
+          </button>
+          <img id="lightboxImg" alt="Poster pakej pilihan" decoding="async" referrerpolicy="no-referrer" />
+          <button type="button" class="lightbox-nav lightbox-nav--next" id="lightboxNextBtn" aria-label="Poster seterusnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-details">
+          <p class="lightbox-kicker" id="lightboxKicker"></p>
+          <h2 id="lightboxTitle"></h2>
+          <p class="lightbox-price tabular" id="lightboxPrice"></p>
+          <ul class="lightbox-features" id="lightboxFeatures"></ul>
+          <p class="lightbox-note" id="lightboxNote"></p>
+          <div class="lightbox-actions">
+            <button type="button" class="btn btn-primary btn-block" id="lightboxAddBtn">
+              Tambah ke Troli
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Playful Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
